@@ -1,0 +1,870 @@
+<!DOCTYPE html>
+
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml">
+
+    <head runat="server">
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+        <!-- Primary Meta Tags -->
+        <title>Satya special school</title>
+        <meta name="title" content="Satya special school">
+        <meta name="description" content="">
+        <!-- Open Graph / Facebook -->
+        <meta property="og:type" content="website">
+        <meta property="og:url" content=" ">
+        <meta property="og:title" content="Satya special school">
+        <meta property="og:description" content="">
+        <meta property="og:image" content=" ">
+        <!-- Twitter -->
+        <meta property="twitter:card" content="summary_large_image">
+        <meta property="twitter:url" content=" ">
+        <meta property="twitter:title" content="Satya special school">
+        <meta property="twitter:description" content=" ">
+        <meta property="twitter:image" content=" ">
+    
+        <!-- FAVICON FILES -->
+        <link href="assets/images/fav-icon.png" rel="shortcut icon">
+
+        <!-- CSS FILES -->
+        <link rel="stylesheet" href="assets/css/font-awesome.min.css">
+        <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+        <link rel="stylesheet" href="assets/css/aos.css">
+        <link rel="stylesheet" href="assets/css/style.css">
+        <link rel="stylesheet" href="assets/css/animate.min.css">
+
+        <link rel="stylesheet" href="assets/css/menu.css">
+        <link rel="stylesheet" type="text/css" href="assets/css/magnific-popup.css" />
+
+        <link rel="stylesheet" type="text/css" href="assets/css/webinars.css" />
+        <link rel="stylesheet" type="text/css" href="assets/css/tab.css" />
+        
+
+    </head>
+    <body>
+        <header>
+            <div class="row col-lg-12 mx-0 pr-sm-0">
+                <div class="col-lg-2 col-sm-2 col-3 logo animated fadeInDown" style="animation-delay: .5s">
+                    <img src="assets/images/logo.png">
+                </div>
+                <div class="col-4 ml-auto d-sm-none">
+                    <div class="menu-bar-icon" onclick="openNav()">
+                        <img src="assets/images/menu.svg" style="width: 30px;">
+                    </div>
+                </div>
+                <div class="col-lg-10 col-sm-10 col-12 px-0 align-self-lg-start align-self-center">
+                    <div class="col-lg-12 row mx-0 top-header animated fadeInDown" style="animation-delay: .5s">
+                        <div class="ml-sm-auto d-sm-flex w-xs-100">
+                            <div class="search w-xs-100">
+                                <input class="w-xs-100" type="text" placeholder="Search">
+                                <a id="btnGo" class="icon-container search-btn" href="#"><img src="assets/images/search-btn.png"></a>
+                            </div>
+                            <div class="menu-list-s">
+                                <ul>
+                                    <li><a href="#">Home</a></li>
+                                    <li><a href="#">Contact</a></li>
+                                    <li><a href="#">Akkarai Foundation</a></li>
+                                </ul>
+                                <img src="assets/images/danamojo.png">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-12 row mx-0 bottom-header d-none d-lg-flex">
+                        <ul>
+                            <li class="menu-item">
+                                <a href="#">Who we are</a>
+                            </li>
+                            <li class="menu-item">
+                                <a href="#">What we do</a>
+                                <ol class="sub-menu big-w">
+                                    <li class="menu-item">
+                                        <a href="#">Functional and Academic Intervention</a>
+                                        <ol class="sub-menu-1 big-w">
+                                            <li class="menu-item"><a href="#">Early Intervention Centre</a></li>
+                                            <li class="menu-item"><a href="#">Functional and Academic Education</a></li>
+                                            <li class="menu-item"><a href="#">Skill Training Center</a></li>
+                                            <li class="menu-item"><a href="#">Speciality Centres</a></li>
+                                            <li class="menu-item"><a href="#">Village Rehabilitation Centres</a></li>
+                                            <li class="menu-item"><a href="#">Community Rehabilitation Programme and Satellite Centres</a></li>
+                                            <li class="menu-item"><a href="#">Sports for the Disabled</a></li>
+                                        </ol>
+                                    </li>
+                                    <li class="menu-item"><a href="#">Therapeutic Intervention</a></li>
+                                    <li class="menu-item"><a href="#"> Training, Research & Partnership</a></li>
+                                </ol>
+                            </li>
+                            <li class="menu-item">
+                                <a href="#">Media</a>
+                                <ol class="sub-menu med-w">
+                                    <li class="menu-item"><a href="#">Gallery</a></li>
+                                    <li class="menu-item"><a href="#">News & Events</a></li>
+                                    <li class="menu-item"><a href="#">In Press</a></li>
+                                </ol>
+                            </li>
+                            <li class="menu-item">
+                                <a href="#">resources</a>
+                                <ol class="sub-menu med-w">
+                                    <li class="menu-item"><a href="#">Reports</a></li>
+                                    <li class="menu-item"><a href="webinars.html">Webinars</a></li>
+                                </ol>
+                            </li>
+                            <li class="menu-item"><a href="#">participate</a></li>
+                            <li class="menu-item"><a href="#">government programs</a></li>
+                            <li class="menu-item"><a href="#">Volunteer</a></li>
+                        </ul>
+                        <div class="donate">
+                            <a href="#">DONATE</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-12 row mx-0 bottom-header d-none d-md-flex d-sm-flex d-lg-none">
+                    <ul>
+                        <li class="menu-item">
+                            <a href="#">Who we are</a>
+                        </li>
+                        <li class="menu-item">
+                            <a href="#">What we do</a>
+                            <ol class="sub-menu big-w">
+                                <li class="menu-item">
+                                    <a href="#">Functional and Academic Intervention</a>
+                                    <ol class="sub-menu-1 big-w">
+                                        <li class="menu-item"><a href="#">Early Intervention Centre</a></li>
+                                        <li class="menu-item"><a href="#">Functional and Academic Education</a></li>
+                                        <li class="menu-item"><a href="#">Skill Training Center</a></li>
+                                        <li class="menu-item"><a href="#">Speciality Centres</a></li>
+                                        <li class="menu-item"><a href="#">Village Rehabilitation Centres</a></li>
+                                        <li class="menu-item"><a href="#">Community Rehabilitation Programme and Satellite Centres</a></li>
+                                        <li class="menu-item"><a href="#">Sports for the Disabled</a></li>
+                                    </ol>
+                                </li>
+                                <li class="menu-item"><a href="#">Therapeutic Intervention</a></li>
+                                <li class="menu-item"><a href="#"> Training, Research & Partnership</a></li>
+                            </ol>
+                        </li>
+                        <li class="menu-item">
+                            <a href="#">Media</a>
+                            <ol class="sub-menu med-w">
+                                <li class="menu-item"><a href="#">Gallery</a></li>
+                                <li class="menu-item"><a href="#">News & Events</a></li>
+                                <li class="menu-item"><a href="#">In Press</a></li>
+                            </ol>
+                        </li>
+                        <li class="menu-item">
+                            <a href="#">resources</a>
+                            <ol class="sub-menu med-w">
+                                <li class="menu-item"><a href="#">Reports</a></li>
+                                <li class="menu-item"><a href="webinars.html">Webinars</a></li>
+                            </ol>
+                        </li>
+                        <li class="menu-item"><a href="#">participate</a></li>
+                        <li class="menu-item"><a href="#">government programs</a></li>
+                        <li class="menu-item"><a href="#">Volunteer</a></li>
+                    </ul>
+                    <div class="donate">
+                        <a href="#">DONATE</a>
+                    </div>
+                </div>
+                <div id="mySidenav" class="sidenav">
+                    <a href="javascript:void(0)" class="closebtn" onclick="closeNav()">&times;</a>
+                    <ul class="navbar-nav mx-auto headerMenu cl-effect-4">
+                        <li class="nav-item menu-item px-2">
+                            <a class="nav-link px-3 py-1" href="#">Who we are</a>
+                        </li>
+                        <li class="nav-item menu-item px-2">
+                            <a class="nav-link px-3 py-1" href="#">What we do</a>
+                            <ol class="sub-menu">
+                                <li class="menu-item">
+                                    <a href="#">Functional and Academic Intervention</a>
+                                    <ol class="sub-menu-1">
+                                        <li class="menu-item"><a href="#">Early Intervention Centre</a></li>
+                                        <li class="menu-item"><a href="#">Functional and Academic Education</a></li>
+                                        <li class="menu-item"><a href="#">Skill Training Center</a></li>
+                                        <li class="menu-item"><a href="#">Speciality Centres</a></li>
+                                        <li class="menu-item"><a href="#">Village Rehabilitation Centres</a></li>
+                                        <li class="menu-item"><a href="#">Community Rehabilitation Programme and Satellite Centres</a></li>
+                                        <li class="menu-item"><a href="#">Sports for the Disabled</a></li>
+                                    </ol>
+                                </li>
+                                <li class="menu-item"><a href="#">Therapeutic Intervention</a></li>
+                                <li class="menu-item"><a href="#"> Training, Research & Partnership</a></li>
+                            </ol>
+                        </li>
+                        <li class="nav-item menu-item px-2">
+                            <a class="nav-link px-3 py-1" href="#">Media</a>
+                            <ol class="sub-menu">
+                                <li class="menu-item"><a href="#">Gallery</a></li>
+                                <li class="menu-item"><a href="#">News & Events</a></li>
+                                <li class="menu-item"><a href="#">In Press</a></li>
+                            </ol>
+                        </li>
+                        <li class="nav-item menu-item px-2">
+                            <a class="nav-link px-3 py-1" href="#">resources</a>
+                            <ol class="sub-menu">
+                                <li class="menu-item"><a href="#">Reports</a></li>
+                                <li class="menu-item"><a href="webinars.html">Webinars</a></li>
+                            </ol>
+                        </li>
+                        <li class="nav-item menu-item px-2">
+                            <a class="nav-link px-3 py-1" href="#">participate</a>
+                        </li>
+                        <li class="nav-item menu-item px-2">
+                            <a class="nav-link px-3 py-1" href="#">government programs</a>
+                        </li>
+                        <li class="nav-item menu-item px-2">
+                            <a class="nav-link px-3 py-1" href="#">Volunteer</a>
+                        </li>
+                    </ul>
+                    <div class="donate">
+                        <a href="#">DONATE</a>
+                    </div>
+                </div>
+            </div>
+        </header>
+        <!--==== BANNER SECTION 
+        ==============================-->
+        <div class="inner-banner">
+            <img src="assets/images/silder/slider-1.jpg">
+            <div class="inner-banner_overlay">
+                <h4>Webinars</h4>
+                <div class="title-border">
+                    <div class="HistoryMediaText_history-media-text__content-divider__2n8cJ divider Divider_divider__22vay Divider_divider--day__2afh4">
+                        <span class="Divider_divider__bullet__1wrRp"></span>
+                        <span class="Divider_divider__center__3KckN"></span>
+                        <span class="Divider_divider__bullet__1wrRp"></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!--==== END: BANNER SECTION 
+        ==============================-->
+        <!--==== TAB SECTION 
+        ==============================-->
+        <section>
+            <div class="tabs-style-bar">
+                <nav class="col-xl-5 col-lg-7 col-sm-9 col-11 mx-auto px-0">
+                    <ul>
+                        <li class="col-lg-6 pl-sm-0 upcoming-tab">
+                            <a href="webinars.html" class="icon icon-home">
+                                <img src="assets/images/upcoming/upcoming.png">
+                                <span>Upcoming Webinars</span>
+                            </a>
+                        </li>
+                        <li class="col-lg-6 pr-sm-0 completed-tab active">
+                            <a href="completed-webinars.html" class="icon icon-home">
+                                <img src="assets/images/upcoming/complete.png">
+                                <span>Completed Webinars</span>
+                            </a>
+                        </li>
+                    </ul>
+                </nav>
+                <div class="content-wrap">
+                    
+                    <section id="completed-webinars">
+                        <div id="completed-webinars-section">
+                            <div class="col-lg-10 row mx-auto upcoming-event animated fadeInUp" style="animation-delay: .3s">
+                                <div class="col-lg-3 col-sm-4 event-list">
+                                    <div class="event-list_img zoom-gallery1">
+                                        <a href="assets/images/upcoming/webinars-1.png" title="Genetic Counseling in Prenatal Setting">
+                                            <img src="assets/images/upcoming/webinars-1.png">
+                                        </a>
+                                    </div>
+                                </div>
+                                <div class="col-lg-9 col-sm-8 event-list animated fadeInUp" style="animation-delay: .3s">
+                                    <h4>Genetic Counseling in Prenatal Setting</h4>
+                                    <p>
+                                        Are you going to be a mother soon? Is your daughter or daughter-in-law pregnant? Join us for this session to understand the importance of genetic counseling for couples and families, what it means, and the tools and resources available to expectant couples. To deliberate on these and much more, join our experts on Thursday, 25 Nov, 5:00-6:30 pm and get your doubts sorted. 
+                                    </p>
+                                    <div class="link-details">
+                                        <div class="date">
+                                            <p><b>Held on :</b> 25<sup>th</sup> Nov, 2021 @ 5:00 - 6:30 pm </p>
+                                        </div>
+                                        <div class="meet-link mt-1">
+                                            <a href="#" target="_blank"><img src="assets/images/link.png">  Webinar Video</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-lg-10 row mx-auto upcoming-event animated fadeInUp" style="animation-delay: .3s">
+                                <div class="col-lg-3 col-sm-4 event-list">
+                                    <div class="event-list_img zoom-gallery2">
+                                        <a href="assets/images/upcoming/webinars-1.png" title="Genetic Counseling in Prenatal Setting">
+                                            <img src="assets/images/upcoming/webinars-1.png">
+                                        </a>
+                                    </div>
+                                </div>
+                                <div class="col-lg-9 col-sm-8 event-list animated fadeInUp" style="animation-delay: .3s">
+                                    <h4>Genetic Counseling in Prenatal Setting</h4>
+                                    <p>
+                                        Are you going to be a mother soon? Is your daughter or daughter-in-law pregnant? Join us for this session to understand the importance of genetic counseling for couples and families, what it means, and the tools and resources available to expectant couples. To deliberate on these and much more, join our experts on Thursday, 25 Nov, 5:00-6:30 pm and get your doubts sorted. 
+                                    </p>
+                                    <div class="link-details">
+                                        <div class="date">
+                                            <p><b>Held on :</b> 25<sup>th</sup> Nov, 2021 @ 5:00 - 6:30 pm </p>
+                                        </div>
+                                        <div class="meet-link mt-1">
+                                            <a href="#" target="_blank"><img src="assets/images/link.png">  Webinar Video</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-lg-10 row mx-auto upcoming-event animated fadeInUp" style="animation-delay: .3s">
+                                <div class="col-lg-3 col-sm-4 event-list">
+                                    <div class="event-list_img zoom-gallery3">
+                                        <a href="assets/images/upcoming/webinars-1.png" title="Genetic Counseling in Prenatal Setting">
+                                            <img src="assets/images/upcoming/webinars-1.png">
+                                        </a>
+                                    </div>
+                                </div>
+                                <div class="col-lg-9 col-sm-8 event-list animated fadeInUp" style="animation-delay: .3s">
+                                    <h4>Genetic Counseling in Prenatal Setting</h4>
+                                    <p>
+                                        Are you going to be a mother soon? Is your daughter or daughter-in-law pregnant? Join us for this session to understand the importance of genetic counseling for couples and families, what it means, and the tools and resources available to expectant couples. To deliberate on these and much more, join our experts on Thursday, 25 Nov, 5:00-6:30 pm and get your doubts sorted. 
+                                    </p>
+                                    <div class="link-details">
+                                        <div class="date">
+                                            <p><b>Held on :</b> 25<sup>th</sup> Nov, 2021 @ 5:00 - 6:30 pm </p>
+                                        </div>
+                                        <div class="meet-link mt-1">
+                                            <a href="#" target="_blank"><img src="assets/images/link.png">  Webinar Video</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-lg-10 row mx-auto upcoming-event animated fadeInUp" style="animation-delay: .3s">
+                                <div class="col-lg-3 col-sm-4 event-list">
+                                    <div class="event-list_img zoom-gallery4">
+                                        <a href="assets/images/upcoming/webinars-1.png" title="Genetic Counseling in Prenatal Setting">
+                                            <img src="assets/images/upcoming/webinars-1.png">
+                                        </a>
+                                    </div>
+                                </div>
+                                <div class="col-lg-9 col-sm-8 event-list animated fadeInUp" style="animation-delay: .3s">
+                                    <h4>Genetic Counseling in Prenatal Setting</h4>
+                                    <p>
+                                        Are you going to be a mother soon? Is your daughter or daughter-in-law pregnant? Join us for this session to understand the importance of genetic counseling for couples and families, what it means, and the tools and resources available to expectant couples. To deliberate on these and much more, join our experts on Thursday, 25 Nov, 5:00-6:30 pm and get your doubts sorted. 
+                                    </p>
+                                    <div class="link-details">
+                                        <div class="date">
+                                            <p><b>Held on :</b> 25<sup>th</sup> Nov, 2021 @ 5:00 - 6:30 pm </p>
+                                        </div>
+                                        <div class="meet-link mt-1">
+                                            <a href="#" target="_blank"><img src="assets/images/link.png">  Webinar Video</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-lg-10 row mx-auto upcoming-event animated fadeInUp" style="animation-delay: .3s">
+                                <div class="col-lg-3 col-sm-4 event-list">
+                                    <div class="event-list_img zoom-gallery5">
+                                        <a href="assets/images/upcoming/webinars-1.png" title="Genetic Counseling in Prenatal Setting">
+                                            <img src="assets/images/upcoming/webinars-1.png">
+                                        </a>
+                                    </div>
+                                </div>
+                                <div class="col-lg-9 col-sm-8 event-list animated fadeInUp" style="animation-delay: .3s">
+                                    <h4>Genetic Counseling in Prenatal Setting</h4>
+                                    <p>
+                                        Are you going to be a mother soon? Is your daughter or daughter-in-law pregnant? Join us for this session to understand the importance of genetic counseling for couples and families, what it means, and the tools and resources available to expectant couples. To deliberate on these and much more, join our experts on Thursday, 25 Nov, 5:00-6:30 pm and get your doubts sorted. 
+                                    </p>
+                                    <div class="link-details">
+                                        <div class="date">
+                                            <p><b>Held on :</b> 25<sup>th</sup> Nov, 2021 @ 5:00 - 6:30 pm </p>
+                                        </div>
+                                        <div class="meet-link mt-1">
+                                            <a href="#" target="_blank"><img src="assets/images/link.png">  Webinar Video</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-lg-10 row mx-auto upcoming-event animated fadeInUp" style="animation-delay: .3s">
+                                <div class="col-lg-3 col-sm-4 event-list">
+                                    <div class="event-list_img zoom-gallery6">
+                                        <a href="assets/images/upcoming/webinars-1.png" title="Genetic Counseling in Prenatal Setting">
+                                            <img src="assets/images/upcoming/webinars-1.png">
+                                        </a>
+                                    </div>
+                                </div>
+                                <div class="col-lg-9 col-sm-8 event-list animated fadeInUp" style="animation-delay: .3s">
+                                    <h4>Genetic Counseling in Prenatal Setting</h4>
+                                    <p>
+                                        Are you going to be a mother soon? Is your daughter or daughter-in-law pregnant? Join us for this session to understand the importance of genetic counseling for couples and families, what it means, and the tools and resources available to expectant couples. To deliberate on these and much more, join our experts on Thursday, 25 Nov, 5:00-6:30 pm and get your doubts sorted. 
+                                    </p>
+                                    <div class="link-details">
+                                        <div class="date">
+                                            <p><b>Held on :</b> 25<sup>th</sup> Nov, 2021 @ 5:00 - 6:30 pm </p>
+                                        </div>
+                                        <div class="meet-link mt-1">
+                                            <a href="#" target="_blank"><img src="assets/images/link.png">  Webinar Video</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                </div><!-- /content -->
+            </div><!-- /tabs -->
+        </section>
+        
+        <!--==== END: TAB SECTION 
+        ==============================-->
+        
+        
+        
+        <!--==== FOOTER SECTION 
+        ==============================-->
+        <footer data-aos="fade-in" data-aos-duration="2000" data-aos-once="true">
+            <div class="col-lg-12 row mx-0 pr-sm-0">
+                <div class="col-lg-4 col-sm-6 live-feeds">
+                    <h4>Check out Live Feeds</h4>
+                    <iframe src="https://www.facebook.com/plugins/page.php?href=https%3A%2F%2Fwww.facebook.com%2FSatyaSpecialSchool&tabs=timeline&width=460&height=370&small_header=false&adapt_container_width=false&hide_cover=false&show_facepile=false&appId" width="460" height="370" style="border:none;overflow:hidden" scrolling="no" frameborder="0" allowfullscreen="true" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"></iframe>
+                </div>
+                <div class="col-lg-3 col-sm-6 newsletter">
+                    <h4>Newsletter | Feb' 22</h4>
+                    <img src="assets/images/newsletter.png">
+                    <a href="assets/pdf/test.pdf" target="_blank" class="download-btn">
+                        Download
+                        <img src="assets/images/pdf-icon.png">
+                    </a>
+                </div>
+                <div class="col-xl-4 col-lg-5 pr-0">
+                    <div class="subscribe">
+                        <h4>Subscribe to Newsletter</h4>
+                        <input type="email" placeholder="Enter your Email-id">
+                        <div class="send-btn successPopup">
+                            <button id="successPopup"><img src="assets/images/send-icon.png"></button>
+                        </div>
+                    </div>
+                    <div class="contact-section">
+                        <div class="address">
+                            <p>
+                                Plot 6,7,8, E.C.R Road, Opposite Siva Vishnu Mahal, Near Shivaji Statue, Karuvadikuppam, <br>Puducherry - 605008
+                            </p>
+                        </div>
+                    </div>
+                    <hr>
+                    <div class="contact-section">
+                        <div class="address mt-4 mb-4">
+                            <a href="tel:04132263592">0413 - 2263592</a>
+                            <a href="mailto:admin@satyaschool.org">admin@satyaschool.org</a>
+                        </div>
+                    </div>
+                    <hr>
+                    <div class="social-icon">
+                        <ul>
+                            <li><a href="#" target="_blank"><img class="w-25-p" src="assets/images/facebook.png"></a></li>
+                            <li><a href="#" target="_blank"><img class="w-25-p" src="assets/images/twitter.png"></a></li>
+                            <li><a href="#" target="_blank"><img class="w-25-p" src="assets/images/instagram.png"></a></li>
+                            <li><a href="#" target="_blank"><img src="assets/images/linked.png"></a></li>
+                        </ul>
+                    </div>
+                    <div class="copyright">
+                        <p>
+                            © <script type="text/javascript">
+                                var today = new Date()
+                                var year = today.getFullYear()
+                                document.write(year)
+                                </script> SatyaSchool
+                        </p>
+                        <a href="https://duffldigital.com/" target="_blank" style="letter-spacing: 1.5px; text-decoration: none;">Duffl Digital</a>
+                    </div>
+                </div>
+            </div>
+        </footer>
+
+        <div id="success" class="overlay-popup-bg">
+            <div class="popup">
+                <a class="close" id="closethankyou">&times;</a>
+                <div class="content font-weight-bold">
+                    <h3>Subscribed Successfully</h3>
+       
+                </div>
+            </div>
+        </div>
+
+   
+        <!--==== END: FOOTER SECTION 
+        ==============================-->
+        
+        <!-- JS FILES -->
+
+        <script src="assets/js/jquery.min.js"></script>
+        <script src="assets/js/popper.min.js"></script>
+        <script src="assets/js/bootstrap.min.js"></script>
+        <script src="assets/js/aos.js"></script>
+        <script src="assets/js/jquery.js"></script>
+
+        <script src="assets/js/jquery.magnific-popup.js"></script>
+
+        <script src="assets/js/pagination1.js"></script>
+
+        <!-- <script src="assets/js/jquery-3.1.1.slim.min.js"></script>
+        <script src="assets/js/bootstrap-4-latest.min.js"></script> -->
+
+
+        <script>  AOS.init();</script>
+
+        <!-- <script>
+             $('.upcoming-tab').click(function(){
+                $('.upcoming-tab').addClass('active'); 
+                $('.completed-tab').removeClass('active');
+                $('#upcoming-webinars').show();
+                $('#completed-webinars').hide();
+            });
+            $('.completed-tab').click(function(){
+                $('.upcoming-tab').removeClass('active'); 
+                $('.completed-tab').addClass('active');
+                $('#upcoming-webinars').hide();
+                $('#completed-webinars').show();
+            });
+        </script> -->
+        <script>
+
+            $(document).ready(function() {
+    
+                 // add this code after popup JS file is included
+    
+                $.magnificPopup.instance.next = function() {    
+    
+                    // if index is not last, call parent method
+    
+                    if($.magnificPopup.instance.index < $.magnificPopup.instance.items.length - 1) {
+    
+                        // You may call parent ("original") method like so:
+    
+                        $.magnificPopup.proto.next.call(this /*, optional arguments */);
+    
+                    }
+    
+                };
+    
+                $.magnificPopup.instance.prev = function() {
+    
+                    // if index is not first, call parent method
+    
+                    if($.magnificPopup.instance.index > 0) {
+    
+                        // You may call parent ("original") method like so:
+    
+                        $.magnificPopup.proto.prev.call(this /*, optional arguments */);
+    
+                    }
+    
+                };
+    
+    
+    
+                $.magnificPopup.instance.toggleArrows = function() {
+    
+                    // if index is not last, show the Next-Image Arrow Button:
+    
+                    if($.magnificPopup.instance.index < $.magnificPopup.instance.items.length - 1) {
+    
+                        $(".mfp-arrow-right").show();
+    
+                    }
+    
+                    // if index is last, hide the Next-Image Arrow Button:
+    
+                    if($.magnificPopup.instance.index == $.magnificPopup.instance.items.length - 1) {
+    
+                        $(".mfp-arrow-right").hide();
+    
+                    }
+    
+    
+    
+                    // if index is not first, show the Previous-Image Arrow Button:
+    
+                    if($.magnificPopup.instance.index > 0) {
+    
+                        $(".mfp-arrow-left").show();
+    
+                    }
+    
+                    // if index is first, hide the Previous-Image Arrow Button:
+    
+                    if($.magnificPopup.instance.index == 0) {
+    
+                        $(".mfp-arrow-left").hide();
+    
+                    }
+    
+                };
+    
+    
+    
+                $.magnificPopup.instance.updateItemHTML = function() {
+    
+                    $.magnificPopup.instance.toggleArrows();
+    
+                    // You may call parent ("original") method like so:
+    
+                    $.magnificPopup.proto.updateItemHTML.call(this /*, optional arguments */);
+    
+                };
+    
+                $('.zoom-gallery1').magnificPopup({
+    
+                    delegate: 'a',
+    
+                    type: 'image',
+    
+                    closeOnContentClick: false,
+    
+                    closeBtnInside: false,
+    
+                    mainClass: 'mfp-with-zoom mfp-img-mobile',
+    
+                    image: {
+    
+                        verticalFit: true,
+    
+                        // titleSrc: function(item) {
+    
+                        //     return item.el.attr('title') + ' &middot; <a class="image-source-link" href="'+item.el.attr('data-source')+'" target="_blank">image source</a>';
+    
+                        // }
+    
+                    },
+    
+                    gallery: {
+    
+                        enabled: true
+    
+                    },
+    
+                    zoom: {
+    
+                        enabled: true,
+    
+                        duration: 300, // don't foget to change the duration also in CSS
+    
+                        opener: function(element) {
+    
+                            return element.find('img');
+    
+                        }
+    
+                    }
+    
+                    
+    
+                });
+                $('.zoom-gallery2').magnificPopup({
+    
+    delegate: 'a',
+    
+    type: 'image',
+    
+    closeOnContentClick: false,
+    
+    closeBtnInside: false,
+    
+    mainClass: 'mfp-with-zoom mfp-img-mobile',
+    
+    image: {
+    
+        verticalFit: true,
+    
+        // titleSrc: function(item) {
+    
+        //     return item.el.attr('title') + ' &middot; <a class="image-source-link" href="'+item.el.attr('data-source')+'" target="_blank">image source</a>';
+    
+        // }
+    
+    },
+    
+    gallery: {
+    
+        enabled: true
+    
+    },
+    
+    zoom: {
+    
+        enabled: true,
+    
+        duration: 300, // don't foget to change the duration also in CSS
+    
+        opener: function(element) {
+    
+            return element.find('img');
+    
+        }
+    
+    }
+    
+    
+    
+    });
+    $('.zoom-gallery3').magnificPopup({
+    delegate: 'a',
+    type: 'image',
+    closeOnContentClick: false,
+    closeBtnInside: false,
+    mainClass: 'mfp-with-zoom mfp-img-mobile',
+    image: {
+        verticalFit: true,
+        // titleSrc: function(item) {
+        //     return item.el.attr('title') + ' &middot; <a class="image-source-link" href="'+item.el.attr('data-source')+'" target="_blank">image source</a>';
+        // }
+    },
+    gallery: {
+        enabled: true
+    },
+    zoom: {
+        enabled: true,
+        duration: 300, // don't foget to change the duration also in CSS
+        opener: function(element) {
+            return element.find('img');
+        }
+    }
+});
+$('.zoom-gallery4').magnificPopup({
+    delegate: 'a',
+    type: 'image',
+    closeOnContentClick: false,
+    closeBtnInside: false,
+    mainClass: 'mfp-with-zoom mfp-img-mobile',
+    image: {
+        verticalFit: true,
+        // titleSrc: function(item) {
+        //     return item.el.attr('title') + ' &middot; <a class="image-source-link" href="'+item.el.attr('data-source')+'" target="_blank">image source</a>';
+        // }
+    },
+    gallery: {
+        enabled: true
+    },
+    zoom: {
+        enabled: true,
+        duration: 300, // don't foget to change the duration also in CSS
+        opener: function(element) {
+            return element.find('img');
+        }
+    }
+});
+$('.zoom-gallery5').magnificPopup({
+    delegate: 'a',
+    type: 'image',
+    closeOnContentClick: false,
+    closeBtnInside: false,
+    mainClass: 'mfp-with-zoom mfp-img-mobile',
+    image: {
+        verticalFit: true,
+        // titleSrc: function(item) {
+        //     return item.el.attr('title') + ' &middot; <a class="image-source-link" href="'+item.el.attr('data-source')+'" target="_blank">image source</a>';
+        // }
+    },
+    gallery: {
+        enabled: true
+    },
+    zoom: {
+        enabled: true,
+        duration: 300, // don't foget to change the duration also in CSS
+        opener: function(element) {
+            return element.find('img');
+        }
+    }
+});
+$('.zoom-gallery6').magnificPopup({
+    delegate: 'a',
+    type: 'image',
+    closeOnContentClick: false,
+    closeBtnInside: false,
+    mainClass: 'mfp-with-zoom mfp-img-mobile',
+    image: {
+        verticalFit: true,
+        // titleSrc: function(item) {
+        //     return item.el.attr('title') + ' &middot; <a class="image-source-link" href="'+item.el.attr('data-source')+'" target="_blank">image source</a>';
+        // }
+    },
+    gallery: {
+        enabled: true
+    },
+    zoom: {
+        enabled: true,
+        duration: 300, // don't foget to change the duration also in CSS
+        opener: function(element) {
+            return element.find('img');
+        }
+    }
+});
+                
+    
+            });
+    
+        </script>
+        <!-- <script>
+         $(document).ready(function() {
+
+
+                var $videoSrc;  
+                $('.video-btn').click(function() {
+                    $videoSrc = $(this).data( "src" );
+                });
+                console.log($videoSrc);
+
+                $('#myModal').on('shown.bs.modal', function (e) {
+                    
+                $("#video").attr('src',$videoSrc + "?autoplay=1&amp;modestbranding=1&amp;showinfo=0" ); 
+                })
+                
+                $('#myModal').on('hide.bs.modal', function (e) {
+                    $("#video").attr('src',$videoSrc); 
+                }) 
+                
+            });
+        </script> -->
+
+    <script>
+        //sidemenu bar
+        function openNav() {
+            document.getElementById("mySidenav").style.width = "260px";
+        }
+        function closeNav() {
+            document.getElementById("mySidenav").style.width = "0";
+        }
+    </script>
+    <script>
+        jQuery(function($) {
+      
+        // Function which adds the 'animated' class to any '.animatable' in view
+        var doAnimations = function() {
+            
+            // Calc current offset and get all animatables
+            var offset = $(window).scrollTop() + $(window).height(),
+                $animatables = $('.animatable');
+            
+            // Unbind scroll handler if we have no animatables
+            if ($animatables.length == 0) {
+            $(window).off('scroll', doAnimations);
+            }
+            
+            // Check all animatables and animate them if necessary
+                $animatables.each(function(i) {
+            var $animatable = $(this);
+                    if (($animatable.offset().top + $animatable.height() - 20) < offset) {
+                $animatable.removeClass('animatable').addClass('animated');
+                    }
+            });
+        
+            };
+        
+        // Hook doAnimations on scroll, and trigger a scroll
+            $(window).on('scroll', doAnimations);
+        $(window).trigger('scroll');
+        
+        });
+
+        $(document).ready(function () {
+            $(".successPopup").click(function () {
+                $("#success").css("display", "block");
+            });
+            $("#closethankyou").click(function () {
+                $("#success").css("display", "none");
+            });
+        });
+    </script>
+        
+    </body>
+
+</html>

@@ -1,0 +1,215 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Web;
+using System.Web.UI;
+using System.Web.UI.WebControls;
+using System.Text;
+using System.Data;
+
+public partial class admin_TheraphyNew : System.Web.UI.Page
+{
+    protected void Page_Load(object sender, EventArgs e)
+    {
+        BindContent();
+        BindTabs();
+    }
+    public void BindContent()
+    {
+        SPageContent content = new SPageContent();
+        //StringBuilder sbMenu = new StringBuilder();
+        DataSet dsContent = content.ViewActivePageContentByCategory("Therapeutic Intervention");
+        if (dsContent.Tables.Count > 0 && dsContent.Tables[0].Rows.Count > 0)
+        {
+            string filePath = System.Configuration.ConfigurationManager.AppSettings["catgeorypath"];
+            if (!string.IsNullOrEmpty(Convert.ToString(dsContent.Tables[0].Rows[0]["BannerImage"])))
+            {
+
+                string stImage = filePath + @"/" + Convert.ToString(dsContent.Tables[0].Rows[0]["BannerImage"]);
+                phImageStart.Controls.Add(new LiteralControl("<div class='card card-image w-100 aboutUsPageImage' style='background-image: url(" + stImage + ")';>"));
+                phImageStart1.Controls.Add(new LiteralControl("</div>"));
+            }
+            if (!string.IsNullOrEmpty(Convert.ToString(dsContent.Tables[0].Rows[0]["PageContent"])))
+            {
+
+                string PageContent = Convert.ToString(dsContent.Tables[0].Rows[0]["PageContent"]);
+                phContent.Controls.Add(new LiteralControl(PageContent.Trim()));
+
+            }
+           
+        }
+
+
+
+    }
+
+    public void BindTabs()
+    {
+        STabContent content = new STabContent();
+        StringBuilder sbTab = new StringBuilder();
+        DataSet dsContent = content.ViewActiveTabContentByCategory("Therapeutic Intervention", 0);
+        if (dsContent.Tables.Count > 0 && dsContent.Tables[0].Rows.Count > 0)
+        {
+            for (int i = 0; i < dsContent.Tables[0].Rows.Count; i++)
+            {
+                string stTabName = Convert.ToString(dsContent.Tables[0].Rows[i]["TabName"]);
+                string stTabId = GetTabName(stTabName);
+                if (i == 0)
+                {
+                    sbTab.AppendLine("<li class='nav-item swiper-slide'><a class='nav-link active' data-toggle='tab' href='#" + stTabId + "' role='tab' aria-controls='" + stTabId + "' aria-selected='true'>" + stTabName + "</a></li>");
+                }
+                else
+                {
+                    sbTab.AppendLine("<li class='nav-item swiper-slide'> <a class='nav-link' data-toggle='tab' href='#" + stTabId + "' role='tab' aria-controls='" + stTabId + "' aria-selected='true'>" + stTabName + "</a></li>");
+                }
+            }
+            phTabs.Controls.Add(new LiteralControl(sbTab.ToString()));
+            BindTabsContent();
+        }
+
+
+
+    }
+
+    public void BindTabsContent()
+    {
+        STabContent content = new STabContent();
+        StringBuilder sbTab = new StringBuilder();
+       STabInners tabInner = new STabInners();
+        DataSet dsContent = content.ViewActiveTabContentByCategory("Therapeutic Intervention", 0);
+        if (dsContent.Tables.Count > 0 && dsContent.Tables[0].Rows.Count > 0)
+        {
+            string filePath = System.Configuration.ConfigurationManager.AppSettings["catgeorypath"];
+            for (int i = 0; i < dsContent.Tables[0].Rows.Count; i++)
+            {
+                int tabId= Convert.ToInt32(dsContent.Tables[0].Rows[i]["Sno"]);
+                string stTabName = Convert.ToString(dsContent.Tables[0].Rows[i]["TabName"]);
+                string stTabContent = Convert.ToString(dsContent.Tables[0].Rows[i]["TabContent"]);
+                string stTabImage = filePath + @"/" + Convert.ToString(dsContent.Tables[0].Rows[i]["TabImage"]);
+                string stTabId = GetTabName(stTabName);
+                string stTabInnerName = Convert.ToString(dsContent.Tables[0].Rows[i]["InnerSectionTitle"]);
+                DataSet dstabInner = tabInner.ViewActiveTabInnerSectionByTab(tabId);
+                if (i == 0)
+                {
+                    sbTab.AppendLine("<div class='tab-pane fade show active' id='" + stTabId + "' role='tabpanel' aria-labelledby=" + stTabId + ">");
+                    sbTab.AppendLine("<div class='container-fluid px-3 px-xl-5'>");
+                    sbTab.AppendLine("<div class='px-xl-5'>");
+                    sbTab.AppendLine("<div class='row'>");
+                    sbTab.AppendLine("<div class='col-xl-8'>");
+                    sbTab.AppendLine("<div class='defaultTabInnerSectionMaybe pb-xl-5'>");
+                    sbTab.AppendLine("<h1>" + stTabName + "</h1>");
+                    sbTab.AppendLine("<div>");
+                    sbTab.AppendLine(GetContent(stTabContent.Trim()));
+                    sbTab.AppendLine("</div>");
+                    sbTab.AppendLine("</div>");
+                    sbTab.AppendLine("</div>");
+                    sbTab.AppendLine("<div class='col-xl-4'>");
+                    sbTab.AppendLine("<div class='position-relative d-flex justify-content-center pb-xl-5'>");
+                    sbTab.AppendLine("<img src='" + stTabImage + "' class='img-fluid' alt=''>");
+                    sbTab.AppendLine("<img src='./img/Theraphy/Layer3.png' class='theSplash' alt=''>");
+                    sbTab.AppendLine("</div>");
+                    sbTab.AppendLine("</div>");
+                    sbTab.AppendLine("</div>");
+                    sbTab.AppendLine("</div>");
+                    sbTab.AppendLine("</div>");
+                    if (dstabInner.Tables.Count > 0 && dstabInner.Tables[0].Rows.Count > 0)
+                    {
+                        sbTab.AppendLine("<div class='card card-image w-100 aboutUsPageImage darkTreat'>");
+                        sbTab.AppendLine("<div class='text-white text-center flex-column center  w-100 d-flex align-items-center  py-4 px-4'>");
+                        sbTab.AppendLine("<h3 class='card-title pt-2'>"+ stTabInnerName + "</h3>");
+                        sbTab.AppendLine("</div></div>");
+                        sbTab.AppendLine("<div class='infoAboveCard'>");
+                        sbTab.AppendLine("<div class='content'>");
+                        for (int j = 0; j < dstabInner.Tables[0].Rows.Count; j++)
+                        {
+                            string stTitle = Convert.ToString(dstabInner.Tables[0].Rows[j]["Title"]);
+                            string stContent = Convert.ToString(dstabInner.Tables[0].Rows[j]["InnerContent"]);
+                            string stImage = filePath + @"/" + Convert.ToString(dstabInner.Tables[0].Rows[j]["Image"]);
+                            if (!string.IsNullOrEmpty(stTitle))
+                                sbTab.AppendLine("<h5>" + stTitle + "</h5>");
+                            sbTab.AppendLine("<img src='" + stImage + "' class='w-100 mb-3' alt=''>");
+                            sbTab.AppendLine(stContent);
+                        }
+                        sbTab.AppendLine("</div>");
+                        sbTab.AppendLine("</div>");
+                    }
+                    sbTab.AppendLine("</div>");
+                }
+                else
+                {
+                    sbTab.AppendLine("<div class='tab-pane fade' id='" + stTabId + "' role='tabpanel' aria-labelledby=" + stTabId + ">");
+                    sbTab.AppendLine("<div class='container-fluid px-3 px-xl-5'>");
+                    sbTab.AppendLine("<div class='px-xl-5'>");
+                    sbTab.AppendLine("<div class='row'>");
+                    sbTab.AppendLine("<div class='col-xl-8'>");
+                    sbTab.AppendLine("<div class='defaultTabInnerSectionMaybe pb-xl-5'>");
+                    sbTab.AppendLine("<h1>" + stTabName + "</h1>");
+                    sbTab.AppendLine("<div>");
+                    sbTab.AppendLine(GetContent(stTabContent.Trim()));
+                    sbTab.AppendLine("</div>");
+                    sbTab.AppendLine("</div>");
+                    sbTab.AppendLine("</div>");
+                    sbTab.AppendLine("<div class='col-xl-4'>");
+                    sbTab.AppendLine("<div class='position-relative d-flex justify-content-center pb-xl-5'>");
+                    sbTab.AppendLine("<img src='" + stTabImage + "' class='img-fluid' alt=''>");
+                    sbTab.AppendLine("<img src='./img/Theraphy/Layer3.png' class='theSplash' alt=''>");
+                    sbTab.AppendLine("</div>");
+                    sbTab.AppendLine("</div>");
+                    sbTab.AppendLine("</div>");
+                    sbTab.AppendLine("</div>");
+                    sbTab.AppendLine("</div>");
+                    if (dstabInner.Tables.Count > 0 && dstabInner.Tables[0].Rows.Count > 0)
+                    {
+                        sbTab.AppendLine("<div class='card card-image w-100 aboutUsPageImage darkTreat'>");
+                        sbTab.AppendLine("<div class='text-white text-center flex-column center  w-100 d-flex align-items-center  py-4 px-4'>");
+                        sbTab.AppendLine("<h3 class='card-title pt-2'>" + stTabInnerName + "</h3>");
+                        sbTab.AppendLine("</div></div>");
+                        sbTab.AppendLine("<div class='infoAboveCard'><div class='content'>");
+                        for (int j = 0; j < dstabInner.Tables[0].Rows.Count; j++)
+                        {
+                            string stTitle = Convert.ToString(dstabInner.Tables[0].Rows[j]["Title"]);
+                            string stContent = Convert.ToString(dstabInner.Tables[0].Rows[j]["InnerContent"]);
+                            string stImage = filePath + @"/" + Convert.ToString(dstabInner.Tables[0].Rows[j]["Image"]);
+                            if (!string.IsNullOrEmpty(stTitle))
+                                sbTab.AppendLine("<h5>" + stTitle + "</h5>");
+                            sbTab.AppendLine("<img src='" + stImage + "' class='w-100 mb-3' alt=''>");
+                            sbTab.AppendLine(stContent);
+                        }
+                        sbTab.AppendLine("</div>");
+                        sbTab.AppendLine("</div>");
+                    }
+                    sbTab.AppendLine("</div>");
+                }
+            }
+            phTabContent.Controls.Add(new LiteralControl(sbTab.ToString()));
+        }
+
+
+
+    }
+    public string GetContent(string strContent)
+    {
+        string st = strContent;
+        if (strContent.Contains("<ul>"))
+            st= st.Replace("<ul>", "<div class='mb-3'>");
+        if (strContent.Contains("</ul>"))
+            st = st.Replace("</ul>", "</div>");
+        if (strContent.Contains("<li>"))
+            st = st.Replace("<li>", "<div class='customBulletin'>");
+        if (strContent.Contains("</li>"))
+            st = st.Replace("</li>", "</div>");
+        return st;
+    }
+    public string GetTabName(string stTabName)
+    {
+        string[] stTab = stTabName.Split(' ');
+        if (stTab.Length > 0)
+        {
+            return stTab[0].Trim();
+        }
+        else
+        {
+            return stTabName;
+        }
+    }
+}

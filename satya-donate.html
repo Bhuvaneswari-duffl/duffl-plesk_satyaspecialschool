@@ -1,0 +1,751 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0 user-scalable=0" />
+  <meta http-equiv="x-ua-compatible" content="ie=edge" />
+  <meta name="theme-color" content="#0e6faa" />
+  <title>Donation</title>
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.8.2/css/all.css" />
+  <!-- Bootstrap core CSS -->
+  <link href="css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="css/bootnavbar.css" />
+  <!-- Material Design Bootstrap -->
+  <link href="css/mdb.min.css" rel="stylesheet" />
+  <!-- Your custom styles (optional) -->
+  <link href="css/style.css" rel="stylesheet" />
+  <link href="css/custom.css" rel="stylesheet" />
+</head>
+
+<body>
+  <!-- Start your project here-->
+  <header>
+    <nav class="navbar fixed-top navbar-expand-xl scrolling-navbar px-xl-5" id="bootnavbar">
+      <div class="container-fluid px-3 px-xl-5">
+        <a class="navbar-brand" href="index.html">
+          <img src="./img/home/satyalogo@2x.png" alt="" />
+        </a>
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <div class="d-flex flex-column w-100">
+            <div class="align-self-end mt-3 my-lg-1">
+              <div>
+                <img src="./img/home/donate_btn_powered@2x.png" class="adNavbar mb-2 mb-sm-0" alt="" />
+                <button type="button" class="btn navSupportBtns one" onclick="location.href='Donation.html'">
+                  Donate
+                </button>
+                <button type="button" class="btn navSupportBtns two" onclick="location.href='Contactus.html'">
+                  Contact
+                </button>
+              </div>
+            </div>
+            <ul class="navbar-nav flex-lg-row flex-column align-self-lg-end mt-3 mb-1">
+              <li class="nav-item active">
+                <a class="nav-link" href="Index.html">Home</a>
+              </li>
+              <li class="nav-item dropdown navDrop">
+                <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-toggle="dropdown"
+                  aria-haspopup="true" aria-expanded="true">
+                  WHAT WE DO
+                  <span class="dropDownIcon">
+                    <img src="./img/home/Union3@2x.png" alt="" />
+                  </span>
+                </a>
+                <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                  <!-- Set -->
+                  <li class="nav-item dropdown">
+                    <a class="dropdown-item dropdown-toggle" href="#" id="navbarDropdown1" role="button"
+                      data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                      Functional and Academic Intervention
+                      <span class="dropDownRightIcon">
+                        <img src="./img/home/Union2@2x.png" alt="" />
+                      </span>
+                    </a>
+                    <ul class="dropdown-menu" aria-labelledby="navbarDropdown1">
+                      <li>
+                        <a class="dropdown-item" href="./EIC.html">Early Intervention Centre</a>
+                      </li>
+                      <li>
+                        <a class="dropdown-item" href="./Functional.html">Functional and Academic Education</a>
+                      </li>
+                      <li>
+                        <a class="dropdown-item" href="./SkillTraining.html">Skill Training Center</a>
+                      </li>
+                      <li>
+                        <a class="dropdown-item" href="./speciality_center.html">Speciality Centres</a>
+                      </li>
+                      <li>
+                        <a class="dropdown-item" href="./villageRehab.html">Village Rehabilitation Centres</a>
+                      </li>
+                      <li>
+                        <a class="dropdown-item" href="./communityRehab&satlite.html">Community Rehabilitation Programme
+                          <br />
+                          and Satelite Centres</a>
+                      </li>
+                      <li>
+                        <a class="dropdown-item" href="./sports_disabled.html">Sports for the Disabled</a>
+                      </li>
+                    </ul>
+                  </li>
+                  <li>
+                    <a class="dropdown-item" href="./Theraphy.html">
+                      Therapeutic Intervention</a>
+                  </li>
+                  <li>
+                    <a class="dropdown-item" href="./Training&Research.html">
+                      Training, Research & Partnership
+                    </a>
+                  </li>
+                </ul>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="GovtPrograms.html">Govt. Programs</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="News&Events.html">News & Events</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="rpt.html">Reports</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="Gallery.html">Gallery</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="csr.html">Participate</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="Akkarai.html">Akkarai Foundation</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+  <section class="m-t-100">
+    <section class="aboutuser">
+      <div>
+        <!-- Card -->
+        <div class="card card-image w-100 aboutUsPageImage" style="background-image: url(./img/Participate/Banner.jpg)">
+          <!-- Content -->
+          <div
+            class="text-white text-center flex-column center justify-content-center w-100 d-flex align-items-center py-5 px-4">
+            <p>DONATE</p>
+          </div>
+        </div>
+        <!-- Card -->
+      </div>
+
+      <div class="donatecontent">
+        <div class="container">
+          <div class="donateheader">
+            <div class="donate--head">
+              <h3 class="mb-0">Help us help the needy!</h3>
+            </div>
+            <div class="donate--des">
+              <p class="mb-0">
+                Quaerat assumenda ex exercitationem quis quae. Enim at quo
+                molestias debitis voluptatibus quis nemo impedit. Vitae autem
+                omnis et aliquid eum. Cupiditate sunt excepturi et explicabo
+                in. Et eaque et.
+              </p>
+            </div>
+          </div>
+          <div class="donatecards">
+            <div class="row donate__row">
+              <div class="col-md-4">
+                <div class="donatecard">
+                  <div class="card--img">
+                    <img src="img/donate/card_thumb.png" alt="card--thumb" />
+                  </div>
+                  <div class="card--contnt">
+                    <div class="card--des">
+                      <p class="mb-0">
+                        Sponsor a specialised therapy chair for one child with
+                        multiple disabilities <a data-toggle="popover" data-trigger="hover" rel="popover"
+                          data-placement="auto"
+                          data-content="Our standard practice is to deliver physiotherapy and other services on clean floors 
+                          (with coverings). It keeps costs low 
+                          and enables the child to find balance and a range of sensory integration too. But 
+                          there are instances where the children simply cannot get to the floor. Specifically 
+                          children with multiple disabilities require adjustable seats that can help support legs, 
+                          backs, necks etc. The good news is that now high-quality chairs are available in India. 
+                          We need as many as possible! It can improve the efficacy of therapy to all children, besides 
+                          creating a joyful atmosphere by its vivid colours. Each specialized chair costs Rs. 9,500"
+                          href="javascript:void(0);" data-original-title="" title="" style="color:#00c3ff; font-weight:400;">(More)</a>
+                      </p>
+                    </div>
+                    <div class="row card-cost">
+                      <div class="price text-center">
+                        <h4 class="price--tag mb-0">Rs.9,500</h4>
+                        <span class="tax--info">tax benefits: 50%</span>
+                      </div>
+
+                      <!-- <div class="btn-group value--btn">
+                        <button type="button" class="btn btn--primary">
+                          <span>&#8722;</span>
+                        </button>
+                        <button type="button" class="btn btn--default">
+                          2
+                        </button>
+                        <button type="button" class="btn btn--primary">
+                          <span>&#43;</span>
+                        </button>
+                      </div> -->
+
+                      <div class="custom-input-number btn-group value--btn">
+                        <button type="button" class="cin-btn cin-btn-1 cin-btn-md cin-decrement btn btn--primary">
+                          -
+                        </button>
+
+                        <input type="number" class="cin-input basket-quantity border-boxshadow-outline-None text-center"
+                          step="1" value="1" min="1" max="10">
+                        <button type="button" class="cin-btn cin-btn-1 cin-btn-md cin-increment btn btn--primary">
+                          +
+                        </button>
+                      </div>
+
+                    </div>
+                    <div class="card--total row">
+                      <h4 class="text-uppercase">total</h4>
+                      <span>&#124;</span>
+                      <h4>Rs.19,000</h4>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-4">
+                <div class="donatecard">
+                  <div class="card--img">
+                    <img src="img/donate/card_thumb.png" alt="card--thumb" />
+                  </div>
+                  <div class="card--contnt">
+                    <div class="card--des">
+                      <p class="mb-0">
+                        Sponsor a specialised therapy chair for one child with
+                        multiple disabilities <a data-toggle="popover" data-trigger="hover" rel="popover"
+                        data-placement="auto"
+                        data-content="Our standard practice is to deliver physiotherapy and other services on clean floors 
+                        (with coverings). It keeps costs low 
+                        and enables the child to find balance and a range of sensory integration too. But 
+                        there are instances where the children simply cannot get to the floor. Specifically 
+                        children with multiple disabilities require adjustable seats that can help support legs, 
+                        backs, necks etc. The good news is that now high-quality chairs are available in India. 
+                        We need as many as possible! It can improve the efficacy of therapy to all children, besides 
+                        creating a joyful atmosphere by its vivid colours. Each specialized chair costs Rs. 9,500"
+                        href="javascript:void(0);" data-original-title="" title="" style="color:#00c3ff; font-weight:400;">(More)</a>
+                      </p>
+                    </div>
+                    <div class="row card-cost">
+                      <div class="price text-center">
+                        <h4 class="price--tag mb-0">Rs.9,500</h4>
+                        <span class="tax--info">tax benefits: 50%</span>
+                      </div>
+
+                      <!-- <div class="btn-group value--btn">
+                        <button type="button" class="btn btn--primary">
+                          <span>&#8722;</span>
+                        </button>
+                        <button type="button" class="btn btn--default">
+                          2
+                        </button>
+                        <button type="button" class="btn btn--primary">
+                          <span>&#43;</span>
+                        </button>
+                      </div> -->
+
+
+                      <div class="custom-input-number btn-group value--btn">
+                        <button type="button" class="cin-btn cin-btn-1 cin-btn-md cin-decrement btn btn--primary">
+                          -
+                        </button>
+
+                        <input type="number" class="cin-input basket-quantity border-boxshadow-outline-None text-center"
+                          step="1" value="1" min="1" max="10">
+                        <button type="button" class="cin-btn cin-btn-1 cin-btn-md cin-increment btn btn--primary">
+                          +
+                        </button>
+                      </div>
+
+                    </div>
+                    <div class="card--total row">
+                      <h4 class="text-uppercase">total</h4>
+                      <span>&#124;</span>
+                      <h4>Rs.19,000</h4>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-4">
+                <div class="donatecard">
+                  <div class="card--img">
+                    <img src="img/donate/card_thumb.png" alt="card--thumb" />
+                  </div>
+                  <div class="card--contnt">
+                    <div class="card--des">
+                      <p class="mb-0">
+                        Sponsor a specialised therapy chair for one child with
+                        multiple disabilities <a data-toggle="popover" data-trigger="hover" rel="popover"
+                        data-placement="auto"
+                        data-content="Our standard practice is to deliver physiotherapy and other services on clean floors 
+                        (with coverings). It keeps costs low 
+                        and enables the child to find balance and a range of sensory integration too. But 
+                        there are instances where the children simply cannot get to the floor. Specifically 
+                        children with multiple disabilities require adjustable seats that can help support legs, 
+                        backs, necks etc. The good news is that now high-quality chairs are available in India. 
+                        We need as many as possible! It can improve the efficacy of therapy to all children, besides 
+                        creating a joyful atmosphere by its vivid colours. Each specialized chair costs Rs. 9,500"
+                        href="javascript:void(0);" data-original-title="" title="" style="color:#00c3ff; font-weight:400;">(More)</a>
+                      </p>
+                    </div>
+                    <div class="row card-cost">
+                      <div class="price text-center">
+                        <h4 class="price--tag mb-0">Rs.9,500</h4>
+                        <span class="tax--info">tax benefits: 50%</span>
+                      </div>
+                      <!-- <div class="btn-group value--btn">
+                        <button type="button" class="btn btn--primary">
+                          <span>&#8722;</span>
+                        </button>
+                        <button type="button" class="btn btn--default">
+                          2
+                        </button>
+                        <button type="button" class="btn btn--primary">
+                          <span>&#43;</span>
+                        </button>
+                      </div> -->
+
+                      <div class="custom-input-number btn-group value--btn">
+                        <button type="button" class="cin-btn cin-btn-1 cin-btn-md cin-decrement btn btn--primary">
+                          -
+                        </button>
+
+                        <input type="number" class="cin-input basket-quantity border-boxshadow-outline-None text-center"
+                          step="1" value="1" min="1" max="10">
+                        <button type="button" class="cin-btn cin-btn-1 cin-btn-md cin-increment btn btn--primary">
+                          +
+                        </button>
+                      </div>
+
+                    </div>
+                    <div class="card--total row">
+                      <h4 class="text-uppercase">total</h4>
+                      <span>&#124;</span>
+                      <h4>Rs.19,000</h4>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="row donate__row">
+              <div class="col-md-4">
+                <div class="donatecard">
+                  <div class="card--img">
+                    <img src="img/donate/card_thumb.png" alt="card--thumb" />
+                  </div>
+                  <div class="card--contnt">
+                    <div class="card--des">
+                      <p class="mb-0">
+                        Sponsor a specialised therapy chair for one child with
+                        multiple disabilities <a data-toggle="popover" data-trigger="hover" rel="popover"
+                        data-placement="auto"
+                        data-content="Our standard practice is to deliver physiotherapy and other services on clean floors 
+                        (with coverings). It keeps costs low 
+                        and enables the child to find balance and a range of sensory integration too. But 
+                        there are instances where the children simply cannot get to the floor. Specifically 
+                        children with multiple disabilities require adjustable seats that can help support legs, 
+                        backs, necks etc. The good news is that now high-quality chairs are available in India. 
+                        We need as many as possible! It can improve the efficacy of therapy to all children, besides 
+                        creating a joyful atmosphere by its vivid colours. Each specialized chair costs Rs. 9,500"
+                        href="javascript:void(0);" data-original-title="" title="" style="color:#00c3ff; font-weight:400;">(More)</a>
+                      </p>
+                    </div>
+                    <div class="row card-cost">
+                      <div class="price text-center">
+                        <h4 class="price--tag mb-0">Rs.9,500</h4>
+                        <span class="tax--info">tax benefits: 50%</span>
+                      </div>
+                      <!-- <div class="btn-group value--btn">
+                        <button type="button" class="btn btn--primary">
+                          <span>&#8722;</span>
+                        </button>
+                        <button type="button" class="btn btn--default">
+                          2
+                        </button>
+                        <button type="button" class="btn btn--primary">
+                          <span>&#43;</span>
+                        </button>
+                      </div> -->
+
+                      <div class="custom-input-number btn-group value--btn">
+                        <button type="button" class="cin-btn cin-btn-1 cin-btn-md cin-decrement btn btn--primary">
+                          -
+                        </button>
+
+                        <input type="number" class="cin-input basket-quantity border-boxshadow-outline-None text-center"
+                          step="1" value="1" min="1" max="10">
+                        <button type="button" class="cin-btn cin-btn-1 cin-btn-md cin-increment btn btn--primary">
+                          +
+                        </button>
+                      </div>
+
+
+                    </div>
+                    <div class="card--total row">
+                      <h4 class="text-uppercase">total</h4>
+                      <span>&#124;</span>
+                      <h4>Rs.19,000</h4>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-4">
+                <div class="donatecard">
+                  <div class="card--img">
+                    <img src="img/donate/card_thumb.png" alt="card--thumb" />
+                  </div>
+                  <div class="card--contnt">
+                    <div class="card--des">
+                      <p class="mb-0">
+                        Sponsor a specialised therapy chair for one child with
+                        multiple disabilities <a data-toggle="popover" data-trigger="hover" rel="popover"
+                        data-placement="auto"
+                        data-content="Our standard practice is to deliver physiotherapy and other services on clean floors 
+                        (with coverings). It keeps costs low 
+                        and enables the child to find balance and a range of sensory integration too. But 
+                        there are instances where the children simply cannot get to the floor. Specifically 
+                        children with multiple disabilities require adjustable seats that can help support legs, 
+                        backs, necks etc. The good news is that now high-quality chairs are available in India. 
+                        We need as many as possible! It can improve the efficacy of therapy to all children, besides 
+                        creating a joyful atmosphere by its vivid colours. Each specialized chair costs Rs. 9,500"
+                        href="javascript:void(0);" data-original-title="" title="" style="color:#00c3ff; font-weight:400;">(More)</a>
+                      </p>
+                    </div>
+                    <div class="row card-cost">
+                      <div class="price text-center">
+                        <h4 class="price--tag mb-0">Rs.9,500</h4>
+                        <span class="tax--info">tax benefits: 50%</span>
+                      </div>
+                      <!-- <div class="btn-group value--btn">
+                        <button type="button" class="btn btn--primary">
+                          <span>&#8722;</span>
+                        </button>
+                        <button type="button" class="btn btn--default">
+                          2
+                        </button>
+                        <button type="button" class="btn btn--primary">
+                          <span>&#43;</span>
+                        </button>
+                      </div> -->
+
+                      <div class="custom-input-number btn-group value--btn">
+                        <button type="button" class="cin-btn cin-btn-1 cin-btn-md cin-decrement btn btn--primary">
+                          -
+                        </button>
+
+                        <input type="number" class="cin-input basket-quantity border-boxshadow-outline-None text-center"
+                          step="1" value="1" min="1" max="10">
+                        <button type="button" class="cin-btn cin-btn-1 cin-btn-md cin-increment btn btn--primary">
+                          +
+                        </button>
+                      </div>
+
+                    </div>
+                    <div class="card--total row">
+                      <h4 class="text-uppercase">total</h4>
+                      <span>&#124;</span>
+                      <h4>Rs.19,000</h4>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-4">
+                <div class="donatecard">
+                  <div class="card--img">
+                    <img src="img/donate/card_thumb.png" alt="card--thumb" />
+                  </div>
+                  <div class="card--contnt">
+                    <div class="card--des">
+                      <p class="mb-0">
+                        Sponsor a specialised therapy chair for one child with
+                        multiple disabilities <a data-toggle="popover" data-trigger="hover" rel="popover"
+                          data-placement="auto"
+                          data-content="Our standard practice is to deliver physiotherapy and other services on clean floors (with coverings). It keeps costs low and enables the child to find balance and a range of sensory integration too. But there are instances where the children simply cannot get to the floor. Specifically children with multiple disabilities require adjustable seats that can help support legs, backs, necks etc. The good news is that now high-quality chairs are available in India. We need as many as possible! It can improve the efficacy of therapy to all children, besides creating a joyful atmosphere by its vivid colours. Each specialized chair costs Rs. 9,500"
+                          href="javascript:void(0);" data-original-title="" title="" style="color:#00c3ff; font-weight:400;">(More)</a>
+                      </p>
+                    </div>
+                    <div class="row card-cost">
+                      <div class="price text-center">
+                        <h4 class="price--tag mb-0">Rs.9,500</h4>
+                        <span class="tax--info">tax benefits: 50%</span>
+                      </div>
+                      <!-- <div class="btn-group value--btn">
+                        <button type="button" class="btn btn--primary">
+                          <span>&#8722;</span>
+                        </button>
+                        <button type="button" class="btn btn--default">
+                          2
+                        </button>
+                        <button type="button" class="btn btn--primary">
+                          <span>&#43;</span>
+                        </button>
+                      </div> -->
+
+                      <div class="custom-input-number btn-group value--btn">
+                        <button type="button" class="cin-btn cin-btn-1 cin-btn-md cin-decrement btn btn--primary">
+                          -
+                        </button>
+
+                        <input type="number" class="cin-input basket-quantity border-boxshadow-outline-None text-center"
+                          step="1" value="1" min="1" max="10">
+                        <button type="button" class="cin-btn cin-btn-1 cin-btn-md cin-increment btn btn--primary">
+                          +
+                        </button>
+                      </div>
+
+                    </div>
+                    <div class="card--total row">
+                      <h4 class="text-uppercase">total</h4>
+                      <span>&#124;</span>
+                      <h4>Rs.19,000</h4>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="donatepayment">
+            <div class="container">
+              <div class="row donate__info">
+                <div class="razorpay">
+                  <span>
+                    <img src="img/donate/razorpay.png" alt="razorimg" />
+                  </span>
+                </div>
+                <div class="total--info">
+                  <h4>TOTAL : Rs. <span>22,500</span></h4>
+                  <a class="donate--btn" href="javascript:void(0);" data-toggle="modal" data-target="#donateNow">Donate
+                    Now</a>
+                </div>
+
+              </div>
+              <div class="row card__info">
+                <a href="">
+                  <img src="img/donate/visa_card.png" alt="card" />
+                </a>
+                <a href="">
+                  <img src="img/donate/master_card.png" alt="card" />
+                </a>
+                <a href="">
+                  <img src="img/donate/american_card.png" alt="card" />
+                </a>
+                <a href="">
+                  <img src="img/donate/rupay_card.png" alt="card" />
+                </a>
+                <a href="">
+                  <img src="img/donate/upi_card.png" alt="card" />
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <section class="position-relative donatetax__centerbox">
+        <div class="container">
+          <div class="centerBoxContent">
+            <h1>TAX EXEMPTION</h1>
+            <p class="text-center">
+              All donations to Satya Special School are exempted from Income
+              Tax u/s 80G (5) (vi) of the Income Tax Act 1961.
+            </p>
+            <div class="my-3 text-center">
+              <p class="defColor">For more details please contact :</p>
+              <h5>SPONSORSHIP DIVISION</h5>
+            </div>
+            <div class="row">
+              <div class="col-xl-12 text-center">Phone: 0413-2263592</div>
+              <div class="col-xl-12 text-center">
+                Email : sponsorships@satyaspecialschool.org
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </section>
+  </section>
+  <footer class="pt-5">
+    <div class="container-fluid  px-3 px-xl-5">
+      <div class="px-xl-5">
+        <div class="row">
+          <div class="col-xl-5">
+            <a href="Aboutus.html">
+              <div class="leftContent pl-xl-3 mb-5 mb-xl-0">
+                <h6 class="footerHeadTitle">
+                  About us
+                </h6>
+                <p class="content">Satya’s long journey has been an arduous one but heart warming at the
+                  same time. In
+                  addition to being
+                  trailblazers in the domain of disability management
+                </p>
+            </a>
+            <div class="social">
+              <a href="#">
+                <div class="hold"><img src="./img/facebook-logo@2x.png" alt=""></div>
+              </a>
+              <a href="#">
+                <div class="hold"> <img src="./img/twitter-social-logotype@2x.png" alt=""></div>
+              </a>
+              <a href="#">
+                <div class="hold"><img src="./img/instagram-social-network-logo-of-photo-camera.png" alt=""></div>
+              </a>
+            </div>
+          </div>
+        </div>
+        <div class="col-xl-4">
+          <div class="rightContent border-right mb-5 mb-xl-0">
+            <h6 class="footerHeadTitle">
+              Address
+            </h6>
+            <p class="content d-flex pr-xl-5">
+              <span class="adImgs mr-3"> <img src="./img/home/Path35@2x.png" alt=""> </span>
+              <span>
+                Plot 6,7,8, E.C.R Road, Opposite Siva Vishnu Mahal, Near Shivaji Statue, Karuvadikuppam,
+                Puducherry,
+                605008
+              </span>
+            </p>
+          </div>
+        </div>
+        <div class="col-xl-3">
+          <div class="rightContent  pl-xl-3  mb-xl-0">
+            <h6 class="footerHeadTitle">
+              Contact
+            </h6>
+            <p class="content d-flex mb-3 mb-lg-4">
+              <span class="pnImgs mr-3"> <img src="./img/home/Path36@2x.png" alt=""> </span>
+              <span>
+                0413 - 2263592
+              </span>
+            </p>
+            <p class="content d-flex ">
+              <span class="enImgs mr-3"> <img src="./img/home/envelope@2x.png" alt=""> </span>
+              <span>
+                admin@satyaspecialschool.org
+              </span>
+            </p>
+          </div>
+        </div>
+        <div class="col-12">
+          <div class="rightContent text-center my-3">
+            <p class="mb-0"> Copyright ©2019 All rights reserved | Designed by ParamPriti </p>
+          </div>
+        </div>
+      </div>
+    </div>
+    </div>
+  </footer>
+
+  <div class="modal fade" id="donateNow" tabindex="-1" role="dialog" aria-labelledby="donateNow" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header text-center">
+          <h5 class="modal-title" id="exampleModalLongTitle">Enter Your Details</h5>
+          <!-- <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+            <span aria-hidden="true">&times;</span>
+          </button> -->
+        </div>
+        <div class="modal-body">
+          <div class="form-group">
+            <input type="text" class="form-control" placeholder="Full Name">
+          </div>
+          <div class="form-group">
+            <input type="email" class="form-control" placeholder="Email">
+          </div>
+          <div class="form-group">
+            <input type="number" class="form-control" placeholder="Mobile Number">
+          </div>
+          <div class="form-group">
+            <textarea class="form-control" rows="2" placeholder="Address 1"></textarea>
+          </div>
+          <div class="form-group">
+            <select class="custom-select">
+              <option selected>City</option>
+              <option value="1">One</option>
+              <option value="2">Two</option>
+              <option value="3">Three</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <select class="custom-select">
+              <option selected>State</option>
+              <option value="1">One</option>
+              <option value="2">Two</option>
+              <option value="3">Three</option>
+            </select>
+          </div>
+        </div>
+        <div class="modal-footer">
+
+          <button type="button" class="btn btn-primary">Pay Now</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- Start your project here-->
+  <!-- SCRIPTS -->
+  <!-- JQuery -->
+  <script type="text/javascript" src="js/jquery-3.4.1.min.js"></script>
+  <!-- Bootstrap tooltips -->
+  <script type="text/javascript" src="js/popper.min.js"></script>
+  <!-- Bootstrap core JavaScript -->
+  <script type="text/javascript" src="js/bootstrap.min.js"></script>
+  <script src="js/bootnavbar.js"></script>
+  <script>
+    $(function () {
+      $('#bootnavbar').bootnavbar();
+    });
+  </script>
+  <script>
+
+    $(document).on('click', '.custom-input-number .cin-increment', function (e) {
+      let $input = $(this).siblings('.cin-input'),
+        val = parseInt($input.val()),
+        max = parseInt($input.attr('max')),
+        step = parseInt($input.attr('step'));
+
+      let temp = val + step;
+      $input.val(temp <= max ? temp : max);
+
+    });
+    $(document).on('click', '.custom-input-number .cin-decrement', function (e) {
+      let $input = $(this).siblings('.cin-input'),
+        val = parseInt($input.val()),
+        min = parseInt($input.attr('min')),
+        step = parseInt($input.attr('step'));
+
+      let temp = val - step;
+      $input.val(temp >= min ? temp : min);
+
+
+    });
+  </script>
+  <!-- MDB core JavaScript -->
+  <!-- <script type="text/javascript" src="js/mdb.min.js"></script> -->
+  <script src="./js/swiper.min.js"></script>
+  <script>
+    $(document).ready(function () {
+      $('[data-toggle="popover"]').popover({
+        placement: 'bottom',
+        trigger: 'hover'
+      });
+    });
+  </script>
+</body>
+
+</html>
